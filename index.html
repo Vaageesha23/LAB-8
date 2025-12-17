@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Experiment 8 — OOP Product Showcase</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">OOP Product Showcase</div>
+    <div class="controls">
+      <select id="categoryFilter">
+        <option value="all">All categories</option>
+      </select>
+      <button id="themeToggle">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="productGrid" class="grid"></section>
+  </main>
+
+  <template id="product-card-template">
+    <article class="product-card">
+      <div class="thumb-wrap">
+        <img class="thumb" alt="product image" />
+      </div>
+      <div class="card-body">
+        <h3 class="title"></h3>
+        <p class="meta"></p>
+        <p class="price"></p>
+        <div class="actions">
+          <button class="btn add-cart">Add to cart</button>
+          <button class="btn details">Details</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
